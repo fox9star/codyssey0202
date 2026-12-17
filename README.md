@@ -18,7 +18,7 @@
 
 | 이름 | 역할 | Git Author | 소개 문서 |
 | --- | --- | --- | --- |
-| 김민준 | 팀 리드 / 워크플로우 설계 (`@minjun-kim`) | Minjun Kim | 프로필 등록 예정 |
+| 김민준 | 팀 리드 / GitHub Flow & Branch Protection (`@minjun-kim`) | Minjun Kim | [team/minjun.md](team/minjun.md) |
 | 이서연 | 협업 문서 / 코드 리뷰 & 트러블슈팅 (`@seoyeon-lee`) | Seoyeon Lee | [team/seoyeon.md](team/seoyeon.md) |
 | 박도현 | 소스 유틸 / QA & 히스토리 관리 (`@dohyun-park`) | Dohyun Park | [team/dohyun.md](team/dohyun.md) |
 
@@ -27,6 +27,12 @@
 1. Issue 생성 후 `feature/<member>-<topic>` 브랜치 분기
 2. 커밋 컨벤션 준수 및 PR(`Closes #<이슈>`) 작성
 3. 최소 1명 Approve + 실질 코멘트 반영 후 `main` 병합
+
+## 팀 디렉터리 검증 스크립트
+
+```bash
+python src/team_directory.py
+```
 
 ## 저장소 구조
 
