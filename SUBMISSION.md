@@ -6,7 +6,7 @@
 ## Team
 - **팀명**: GitFlow Trio (3인 시뮬레이션: 김민준, 이서연, 박도현)
 - **선택 결과물**: `(B) 팀 소개 문서 (README + team/)` (+ `src/team_directory.py` 검증 스크립트)
-- **저장소 URL**: `[실제 GitHub 저장소 생성 후 URL 입력 — 예: https://github.com/<org-or-user>/<repo>]`
+- **저장소 URL**: <https://github.com/fox9star/codyssey0202>
 
 ## Member Issues & PRs (로컬 시뮬레이션 병합 기록 기준)
 
@@ -43,16 +43,16 @@
 - Codeowners Automation: [.github/CODEOWNERS](.github/CODEOWNERS)
 
 ## Evidence
-- `git log --oneline --graph --all` 텍스트 증빙: [docs/git-log-evidence.txt](docs/git-log-evidence.txt) (PR #1~#9 병합 기준 수록; PR #10 병합 이후 전체 그래프는 `git log --oneline --graph --all`로 확인)
+- `git log --oneline --graph --all` 텍스트 증빙: [docs/git-log-evidence.txt](docs/git-log-evidence.txt) (PR #1~#10 병합 기준 수록; 최신 전체 그래프는 `git log --oneline --graph --all`로 확인)
 
-## GitHub 원격 저장소 연결 및 최종 제출 체크리스트
-1. GitHub Organization 또는 개인 저장소 생성 후 팀원 3~5명 Collaborator/팀 멤버 초대
-2. `Settings -> Branches -> Branch protection rules`에서 `main` 보호 규칙 설정:
-   - Require a pull request before merging (최소 1명 Approve)
-   - `main` 직접 Push 금지 (Do not allow bypassing the above settings 권장)
-3. `.github/CODEOWNERS` 및 `team/*.md`, `SUBMISSION.md`의 예시 핸들/URL을 실제 팀원 GitHub 계정과 저장소 URL로 교체
-4. 원격 연결 및 Push:
+## GitHub 원격 저장소 연결 및 남은 웹 설정 체크리스트
+1. 원격 연결 및 `main` 브랜치 Push 완료 대상: <https://github.com/fox9star/codyssey0202>
    ```bash
-   git remote add origin https://github.com/<org-or-user>/<repo>.git
+   git remote add origin https://github.com/fox9star/codyssey0202.git
    git push -u origin main
    ```
+2. GitHub 웹 UI(`Settings -> Collaborators`)에서 팀원 3~5명 초대 및 실제 팀원 GitHub 핸들로 `.github/CODEOWNERS`·`team/*.md` 교체
+3. `Settings -> Branches -> Branch protection rules`에서 `main` 보호 규칙 설정:
+   - Require a pull request before merging (최소 1명 Approve)
+   - `main` 직접 Push 금지 (Do not allow bypassing the above settings 권장)
+4. 실제 GitHub 상에서 Issue/PR을 추가 생성한 경우 위 `Member Issues & PRs`의 `[GitHub PR #... URL 입력]` 항목에 웹 URL 반영
