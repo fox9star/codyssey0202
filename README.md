@@ -24,6 +24,8 @@
 
 ## 협업 워크플로우 요약
 
+자세한 규칙은 [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)를 참고합니다.
+
 1. Issue 생성 후 `feature/<member>-<topic>` 브랜치 분기
 2. 커밋 컨벤션 준수 및 PR(`Closes #<이슈>`) 작성
 3. 최소 1명 Approve + 실질 코멘트 반영 후 `main` 병합
@@ -31,7 +33,7 @@
 ## 팀 디렉터리 검증 스크립트
 
 ```bash
-python src/team_directory.py
+python src/team_directory.py --check
 ```
 
 ## 저장소 구조
