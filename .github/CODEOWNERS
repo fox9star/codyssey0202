@@ -1,0 +1,26 @@
+# GitHub CODEOWNERS (시뮬레이션용 예시 GitHub 핸들 기준)
+# 실제 GitHub 저장소에 적용할 때는 아래 @handle을 팀원들의 실제 GitHub username으로 교체하세요.
+
+# 기본 fallback 리뷰어
+* @minjun-kim
+
+# 프로젝트 루트 및 제출 문서
+/README.md @minjun-kim @seoyeon-lee
+/SUBMISSION.md @minjun-kim @seoyeon-lee @dohyun-park
+
+# 협업 문서 영역
+/docs/ @seoyeon-lee
+/docs/CONTRIBUTING.md @minjun-kim @seoyeon-lee
+/docs/conflict-resolution.md @seoyeon-lee @minjun-kim
+/docs/troubleshooting-log.md @seoyeon-lee @dohyun-park
+/docs/team-workflow-guide.md @dohyun-park @minjun-kim
+/docs/rebase-history.md @dohyun-park
+
+# 팀원별 프로필 및 Python 스크립트
+/src/ @dohyun-park @minjun-kim
+/team/minjun.md @minjun-kim
+/team/seoyeon.md @seoyeon-lee
+/team/dohyun.md @dohyun-park
+
+# GitHub 설정 및 템플릿
+/.github/ @minjun-kim
