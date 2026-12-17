@@ -1,6 +1,6 @@
 # Team Workflow Guide (표준 협업 절차)
 
-> `team-guidelines.md` 초안을 실무형 워크플로우 가이드로 개편한 문서입니다.
+> `team-guidelines.md` 초안을 실무형 워크플로우 가이드로 개편한 문서입니다. 전체 협업 정책은 [CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요.
 
 ## 1. 이슈 생성 및 브랜치 분기
 - 모든 작업은 GitHub Issue 등록 후 `main` 최신 커밋에서 브랜치를 생성합니다.
