@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 from dataclasses import dataclass
 from pathlib import Path
 import sys
@@ -40,15 +41,54 @@ def parse_profile(file_path: Path) -> TeamMemberProfile:
 
 
 def load_team_profiles(team_dir: Path) -> list[TeamMemberProfile]:
-    """Load all markdown profiles from the team directory."""
-    return [parse_profile(path) for path in sorted(team_dir.glob("*.md"))]
+    """Load all member markdown profiles from the team directory."""
+    if not team_dir.is_dir():
+        raise FileNotFoundError(f"Team directory not found: {team_dir}")
+
+    profiles: list[TeamMemberProfile] = []
+    for path in sorted(team_dir.glob("*.md")):
+        if path.name.lower() == "readme.md":
+            continue
+        profiles.append(parse_profile(path))
+    return profiles
 
 
-def main() -> int:
+def validate_profiles(profiles: list[TeamMemberProfile]) -> list[str]:
+    """Return validation error messages for incomplete team profiles."""
+    errors: list[str] = []
+    if not profiles:
+        errors.append("No team member markdown files found.")
+        return errors
+
+    for profile in profiles:
+        if not profile.git_author:
+            errors.append(f"{profile.filename}: missing 'Git Author' field")
+        if not profile.role:
+            errors.append(f"{profile.filename}: missing '역할' field")
+    return errors
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Inspect and validate team profiles.")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Fail with non-zero exit code if any team profile is incomplete.",
+    )
+    args = parser.parse_args(argv)
+
     repo_root = Path(__file__).resolve().parent.parent
     profiles = load_team_profiles(repo_root / "team")
     for profile in profiles:
         print(f"- {profile.display_name} ({profile.filename}): {profile.role}")
+
+    if args.check:
+        errors = validate_profiles(profiles)
+        if errors:
+            for err in errors:
+                print(f"ERROR: {err}", file=sys.stderr)
+            return 1
+        print(f"Validation passed: {len(profiles)} team profiles verified.")
     return 0
 
 
