@@ -20,7 +20,7 @@
 | --- | --- | --- | --- |
 | 김민준 | 팀 리드 / 워크플로우 설계 | Minjun Kim | 준비 중 |
 | 이서연 | 협업 문서 / 리뷰 프로세스 | Seoyeon Lee | 준비 중 |
-| 박도현 | 소스 유틸 / QA & 히스토리 관리 | Dohyun Park | 준비 중 |
+| 박도현 | 소스 유틸 / QA & 히스토리 관리 | Dohyun Park | [team/dohyun.md](team/dohyun.md) |
 
 ## 저장소 구조
 
