@@ -4,7 +4,8 @@
 
 ## 프로젝트 소개
 
-- **실습 성격**: 로컬 Git 멀티 팀원 시뮬레이션 + 산출물 완성본 (실제 GitHub 저장소에 연결하여 즉시 확장 가능)
+- **GitHub 저장소**: <https://github.com/fox9star/codyssey0202>
+- **실습 성격**: 로컬 Git 멀티 팀원 시뮬레이션 + 산출물 완성본 (`fox9star/codyssey0202`에 호스팅)
 - **결과물 유형**: `(B) 팀 소개 문서 (README + team/)` + `src/` 팀 디렉터리 검증 스크립트
 - **보너스 과제**: `git rebase -i` 히스토리 정리 + `.github/CODEOWNERS` 리뷰어 자동화 포함
 
