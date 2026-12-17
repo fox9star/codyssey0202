@@ -16,3 +16,4 @@
 - `git log --oneline main..HEAD`로 커밋 히스토리를 점검하고, `python src/team_directory.py --check`를 실행합니다.
 - PR 본문에 What / Why / How 및 `Closes #<이슈번호>`를 작성합니다.
 - 리뷰어 최소 1명 Approve 및 코멘트 상호작용 완료 후 `main`에 병합합니다.
+- 별도의 `develop` 브랜치를 두지 않고, GitHub Flow 원칙에 따라 모든 PR은 `main`으로만 병합합니다.
