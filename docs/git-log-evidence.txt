@@ -1,0 +1,59 @@
+# Git History Evidence (PR #1 ~ PR #9 병합 완료 기준, 9cd1467)
+# 참고: PR #10 병합 이후의 전체 그래프는 로컬 저장소에서 아래 명령으로 즉시 확인할 수 있습니다.
+# $ git log --oneline --graph --all
+
+*   9cd1467 Merge pull request #9 from feature/seoyeon-codeowners-and-logs
+|\  
+| * 6d910a0 docs: apply review feedback assigning co-owners in CODEOWNERS
+| * 7c57173 docs: add CODEOWNERS, conflict log, troubleshooting log, and rebase history
+|/  
+*   b6df052 Merge pull request #8 from fix/dohyun-revert-develop-rule
+|\  
+| * 43900d7 docs: apply review feedback clarifying single main branch policy
+| * 7e446fc Revert "docs: add provisional develop branch note to workflow guide"
+|/  
+*   f791e29 Merge pull request #7 from feature/minjun-guide-checklist
+|\  
+| * 6cbb0d4 docs: apply review feedback clarifying pre-PR main sync check
+| *   9bb965c chore: resolve modify/delete conflict by migrating checklist to team-workflow-guide
+| |\  
+| |/  
+|/|   
+* |   ccbfe6f Merge pull request #6 from feature/dohyun-reorganize-guide
+|\ \  
+| * | f86b8f0 docs: apply review feedback adding CONTRIBUTING cross-link
+| * | b067afe docs: add provisional develop branch note to workflow guide
+| * | 06cc594 docs: rename team-guidelines to team-workflow-guide and restructure
+|/ /  
+| * 5a70eac docs: expand pre-PR validation checklist in team-guidelines
+|/  
+*   e51ab76 Merge pull request #5 from feature/seoyeon-readme-roadmap
+|\  
+| * c92bab9 docs: apply review feedback with CONTRIBUTING link and --check CLI flag
+| *   413b302 chore: resolve README.md team table merge conflict with main
+| |\  
+| |/  
+|/|   
+* |   1fe64d1 Merge pull request #4 from feature/minjun-team-intro
+|\ \  
+| * | 4e1db7a fix: validate team directory and add --check CLI option
+| * | 2daca6c feat: add Minjun profile and team_directory.py inspector
+|/ /  
+| * 8472f93 docs: update Seoyeon profile link and add workflow summary in README
+|/  
+*   9ce6830 Merge pull request #3 from feature/dohyun-team-profile
+|\  
+| * f67f8ac docs: apply review feedback linking dohyun profile in README
+| * 12944fe docs: add Dohyun Park team profile and learning goals
+|/  
+*   e1dce64 Merge pull request #2 from feature/seoyeon-team-profile
+|\  
+| * 7381aa8 docs: apply review feedback with GitHub handle and review scope
+| * d6eb13c docs: add Seoyeon Lee profile and initial team guidelines
+|/  
+*   625eead Merge pull request #1 from feature/minjun-contributing
+|\  
+| * 8edb7c8 docs: apply review feedback on commit rules and conflict workflow
+| * a7f2c45 docs: add contributing guide and Issue/PR templates
+|/  
+* 98e679c chore: initialize repository structure and README
