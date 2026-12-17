@@ -12,7 +12,8 @@
 - Push 전 `git commit --amend`, `git reset --soft HEAD~1`, `git rebase -i`로 깔끔한 커밋 내역을 유지합니다.
 
 ## 3. PR 제출 및 코드 리뷰 절차
-- 제출 전 `git log --oneline main..HEAD`로 커밋 히스토리를 점검하고, `python src/team_directory.py --check`를 실행합니다.
+- 제출 전 `git fetch origin && git merge origin/main`으로 최신 `main`과의 충돌 여부를 먼저 점검합니다.
+- `git log --oneline main..HEAD`로 커밋 히스토리를 점검하고, `python src/team_directory.py --check`를 실행합니다.
 - PR 본문에 What / Why / How 및 `Closes #<이슈번호>`를 작성합니다.
 - 리뷰어 최소 1명 Approve 및 코멘트 상호작용 완료 후 `main`에 병합합니다.
 
