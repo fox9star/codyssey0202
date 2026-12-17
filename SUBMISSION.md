@@ -33,12 +33,26 @@
 - Contributing: [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md)
 - Conflict log: [docs/conflict-resolution.md](docs/conflict-resolution.md)
 - Troubleshooting log: [docs/troubleshooting-log.md](docs/troubleshooting-log.md)
+- Workflow guide & PR/Review log: [docs/team-workflow-guide.md](docs/team-workflow-guide.md), [docs/pr-review-log.md](docs/pr-review-log.md)
 - Team Intro (`README + team/`): [README.md](README.md), [team/minjun.md](team/minjun.md), [team/seoyeon.md](team/seoyeon.md), [team/dohyun.md](team/dohyun.md)
 - Python Validator (`src/`): [src/team_directory.py](src/team_directory.py)
 - Study Notes (6대 과제 목표): [docs/study-notes.md](docs/study-notes.md)
 
 ## Bonus Tasks
 - History Cleanup (`git rebase -i`): [docs/rebase-history.md](docs/rebase-history.md)
+- Codeowners Automation: [.github/CODEOWNERS](.github/CODEOWNERS)
 
 ## Evidence
-- `git log --oneline --graph --all` 텍스트 증빙: [docs/git-log-evidence.txt](docs/git-log-evidence.txt)
+- `git log --oneline --graph --all` 텍스트 증빙: [docs/git-log-evidence.txt](docs/git-log-evidence.txt) (PR #1~#9 병합 기준 수록; PR #10 병합 이후 전체 그래프는 `git log --oneline --graph --all`로 확인)
+
+## GitHub 원격 저장소 연결 및 최종 제출 체크리스트
+1. GitHub Organization 또는 개인 저장소 생성 후 팀원 3~5명 Collaborator/팀 멤버 초대
+2. `Settings -> Branches -> Branch protection rules`에서 `main` 보호 규칙 설정:
+   - Require a pull request before merging (최소 1명 Approve)
+   - `main` 직접 Push 금지 (Do not allow bypassing the above settings 권장)
+3. `.github/CODEOWNERS` 및 `team/*.md`, `SUBMISSION.md`의 예시 핸들/URL을 실제 팀원 GitHub 계정과 저장소 URL로 교체
+4. 원격 연결 및 Push:
+   ```bash
+   git remote add origin https://github.com/<org-or-user>/<repo>.git
+   git push -u origin main
+   ```
